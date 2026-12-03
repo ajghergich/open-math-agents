@@ -1,0 +1,110 @@
+Lean (version 4.27.0, arm64-apple-darwin24.6.0, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+[1/53] A340708F/DPDefs.lean
+  passed in 0.4 s
+[2/53] A340708F/EnumDefs.lean
+  passed in 0.3 s
+[3/53] A340708F/EnumSound.lean
+  passed in 5.6 s
+[4/53] A340708F/Graph.lean
+  passed in 4.1 s
+[5/53] A340708F/Elim.lean
+  passed in 2.4 s
+[6/53] A340708F/DC.lean
+  passed in 2.0 s
+[7/53] A340708F/Statement.lean
+  passed in 1.1 s
+[8/53] A340708F/Bridge.lean
+  passed in 2.6 s
+[9/53] A340708F/EnumSem.lean
+  passed in 3.4 s
+[10/53] A340708F/EnumTop.lean
+  passed in 1.5 s
+[11/53] A340708F/Gen/CtlK4.lean
+  passed in 1.6 s
+[12/53] A340708F/Controls.lean
+  passed in 1.7 s
+[13/53] A340708F/Lower.lean
+  passed in 2.7 s
+[14/53] A340708F/DPSound.lean
+  passed in 4.3 s
+[15/53] A340708F/DPTop.lean
+  passed in 2.9 s
+[16/53] A340708F/Gen/DPTab.lean
+  passed in 407.0 s
+[17/53] A340708F/Gen/D3x10_4x1.lean
+  passed in 51.6 s
+[18/53] A340708F/Gen/D3x8_4x1.lean
+  passed in 9.3 s
+[19/53] A340708F/Gen/D3x8_4x3.lean
+  passed in 279.2 s
+[20/53] A340708F/Gen/D3x8_6x1.lean
+  passed in 11.4 s
+[21/53] A340708F/Gen/D3x7_4x2_5x1.lean
+  passed in 137.8 s
+[22/53] A340708F/Gen/D3x7_4x1_5x1.lean
+  passed in 18.3 s
+[23/53] A340708F/Gen/D3x7_5x1.lean
+  passed in 2.7 s
+[24/53] A340708F/Gen/D3x6_4x1.lean
+  passed in 2.0 s
+[25/53] A340708F/Gen/D3x6_4x2.lean
+  passed in 3.8 s
+[26/53] A340708F/Gen/D3x6_4x3.lean
+  passed in 16.7 s
+[27/53] A340708F/Gen/D3x6_4x5.lean
+  passed in 772.7 s
+[28/53] A340708F/Gen/D3x6_5x2.lean
+  passed in 10.8 s
+[29/53] A340708F/Gen/D3x5_4x3_5x1.lean
+  passed in 33.7 s
+[30/53] A340708F/Gen/D3x5_4x2_5x1.lean
+  passed in 5.4 s
+[31/53] A340708F/Gen/D3x5_4x2_7x1.lean
+  passed in 2.6 s
+[32/53] A340708F/Gen/D3x5_4x1_5x1_6x1.lean
+  passed in 4.4 s
+[33/53] A340708F/Gen/D3x4_4x4.lean
+  passed in 4.0 s
+[34/53] A340708F/Gen/D3x4_4x5.lean
+  passed in 15.4 s
+[35/53] A340708F/Gen/D3x4_4x7.lean
+  passed in 915.9 s
+[36/53] A340708F/Gen/D3x4_4x4_6x1.lean
+  passed in 37.3 s
+[37/53] A340708F/Gen/D3x4_4x2_5x2.lean
+  passed in 6.4 s
+[38/53] A340708F/Gen/D3x4_4x2_6x1.lean
+  passed in 1.9 s
+[39/53] A340708F/Gen/D3x3_4x5_5x1.lean
+  passed in 39.0 s
+[40/53] A340708F/Gen/D3x3_4x4_5x1.lean
+  passed in 5.7 s
+[41/53] A340708F/Gen/D3x3_4x4_7x1.lean
+  passed in 2.4 s
+[42/53] A340708F/Gen/D3x3_4x3_5x1.lean
+  passed in 2.0 s
+[43/53] A340708F/Gen/D3x3_4x3_5x1_6x1.lean
+  passed in 6.0 s
+[44/53] A340708F/Gen/D3x3_4x2_5x1_6x1.lean
+  passed in 1.8 s
+[45/53] A340708F/Gen/D3x2_4x4.lean
+  passed in 1.6 s
+[46/53] A340708F/Gen/D3x2_4x8.lean
+  passed in 49.9 s
+[47/53] A340708F/Gen/D3x2_4x5_6x1.lean
+  passed in 8.0 s
+[48/53] A340708F/Gen/D3x2_4x4_5x2.lean
+  passed in 6.9 s
+[49/53] A340708F/Gen/D3x2_4x4_6x1.lean
+  passed in 1.8 s
+[50/53] A340708F/Gen/D3x2_4x3_5x2_6x1.lean
+  passed in 7.1 s
+[51/53] A340708F/Gen/D3x1_4x4_5x1_6x1.lean
+  passed in 1.8 s
+[52/53] A340708F/Gen/D4x10.lean
+  passed in 10.6 s
+[53/53] A340708F/Main.lean
+'OMA.S_oeis_a340708.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+  passed in 2.3 s
+'OMA.S_oeis_a340708.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified both exact maxima against the catalog definitions.

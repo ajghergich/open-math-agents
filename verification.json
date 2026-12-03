@@ -1,0 +1,10 @@
+{
+  "modules_checked": 53,
+  "last_lines": [
+    "'OMA.S_oeis_a340708.main' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Verified both exact maxima against the catalog definitions."
+  ],
+  "audit_log_sha256": "da5560b852be59d17183b8784ea3755c5bd19893b1d25d82aa9e2b1f498c0c3a",
+  "frozen_sources_sha256": "0f17dae9ea1869818e72211fedf7ee7e43eacffe1ae16953b637f67700c2975d",
+  "published_log_sha256": "65f21f7a4e92d9cf07053fe124ce5de50965bccedc7a834e961427288f15b85a"
+}
