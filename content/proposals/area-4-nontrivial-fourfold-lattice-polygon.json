@@ -1,0 +1,15 @@
+{
+  "id": "area-4-nontrivial-fourfold-lattice-polygon",
+  "title": "Nontrivial fourfold tiling by a convex lattice polygon of area 4",
+  "statement": "Does there exist a closed convex polygon $P$ in $\\mathbb{R}^2$ with all vertices in the standard integer lattice $\\mathbb{Z}^2$ and Euclidean area $4$ that admits a fourfold tiling of the plane and admits no onefold tiling?\n\nAn $m$-fold tiling by $P$ is a family $(P_i)_{i=1}^\\infty$ of congruent copies of $P$ such that each point outside the boundary of every copy belongs to exactly $m$ copies, counted by index. Different indices may have the same copy. Translations, rotations, and reflections are allowed in both tiling conditions.",
+  "why_open": "Kota Chida, Erik D. Demaine, Martin L. Demaine, David Eppstein, Adam Hesterberg, Takashi Horiyama, John Iacono, Hiro Ito, Stefan Langerman, Ryuhei Uehara, and Yushi Uno leave this question open in Sections 4 and 5 of *Multifold Tiles of Polyominoes and Convex Lattice Polygons*, Thai Journal of Mathematics 21(4) (2023), pp. 975–976.\n\nTheorem 4.4 confines any witness to the pentagon labeled (5,2,6)-b in Figure 40 or one of its images under $x \\mapsto Ax+b$, where $A$ is an integer matrix with determinant $1$ or $-1$ and $b \\in \\mathbb{Z}^2$. The authors report that the displayed pentagon admits no onefold tiling. They leave open whether it or another member of its class gives the required fourfold example.\n\nIn the unrestricted convex-polygon setting, Noam D. Elkies gives a twofold tiling by a polygon that admits no onefold tiling. Superposing two copies of that tiling gives a fourfold tiling. The area and standard integer vertex lattice are additional requirements in this question.",
+  "references": [
+    "https://erikdemaine.org/papers/MultiTiling_TJM/paper.pdf#page=19",
+    "https://thaijmath.com/index.php/thaijmath/article/view/1559",
+    "https://mathoverflow.net/a/184417"
+  ],
+  "fields": ["Convex & Discrete Geometry"],
+  "authors": ["Kota Chida et al."],
+  "year": 2023,
+  "proposer": "ajghergich"
+}
