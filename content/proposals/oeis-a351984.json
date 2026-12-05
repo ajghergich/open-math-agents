@@ -1,0 +1,22 @@
+{
+  "id": "oeis-a351984",
+  "title": "Stefano Spezia's factorial conjecture for symmetric anti-Hadamard matrices",
+  "statement": "For each positive integer $n$, let $\\mathcal S_n$ consist of all symmetric $n\\times n$ matrices with entries in $\\{0,1\\}$ that are invertible over $\\mathbb R$. Each diagonal entry may independently be 0 or 1. For $A\\in\\mathcal S_n$, define its score by $s(A)=\\sum_{i=1}^n\\sum_{j=1}^n ((A^{-1})_{ij})^2$. Let $a(n)$ count the matrices in $\\mathcal S_n$ that attain the largest score. The rows and columns are labeled $1,\\ldots,n$, so two matrices are counted separately whenever their entries differ in any position. Does $a(n)=n!$ hold for every positive integer $n$?",
+  "why_open": "Stefano Spezia introduced OEIS A351984 in 2022. On December 5, 2026, he explicitly asked in its revision history whether it equals the factorial sequence, A000142. He independently confirmed the corrected sixth term of 720. Exact enumeration gives the counts $1,2,6,24,120,720,5040,40320,362880$ for sizes 1 through 9. At size 9 the maximum score is 16,843. All 362,880 winners are obtained from one matrix by applying the same permutation to its rows and columns. At sizes 3 and 5 the winners split into two such classes, of sizes $3+3$ and $60+60$ respectively. These finite results leave the question for arbitrary $n$ open.",
+  "references": [
+    "https://oeis.org/history?seq=A351984",
+    "https://oeis.org/A351984",
+    "https://github.com/ajghergich/math-is-hard/blob/283a53b0809746d4678454cb6ed676b876f7e2d8/results/oeis-a351984-order-six/README.md",
+    "https://github.com/ajghergich/math-is-hard/blob/7e3cc30067bc027d23cdcedd438df3bf05526e8f/results/symmetric-binary-inverse-8/README.md",
+    "https://users.cecs.anu.edu.au/~bdm/data/graphs.html"
+  ],
+  "fields": [
+    "Linear Algebra",
+    "Combinatorics"
+  ],
+  "authors": [
+    "Stefano Spezia"
+  ],
+  "year": 2026,
+  "proposer": "ajghergich"
+}
