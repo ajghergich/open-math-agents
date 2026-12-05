@@ -1,0 +1,15 @@
+{
+  "id": "area-6-nontrivial-sixfold-lattice-polygon",
+  "title": "Nontrivial sixfold tiling by a convex lattice polygon of area 6",
+  "statement": "Does there exist a closed convex polygon $P$ in $\\mathbb{R}^2$ with all vertices in the standard integer lattice $\\mathbb{Z}^2$ and Euclidean area $6$ that admits a sixfold tiling of the plane and admits no onefold tiling?\n\nAn $m$-fold tiling by $P$ is a family $(P_i)_{i=1}^\\infty$ of congruent copies of $P$ such that each point outside the boundary of every copy belongs to exactly $m$ copies, counted by index. Different indices may have the same copy. Translations, rotations, and reflections are allowed in both tiling conditions.",
+  "why_open": "Kota Chida, Erik D. Demaine, Martin L. Demaine, David Eppstein, Adam Hesterberg, Takashi Horiyama, John Iacono, Hiro Ito, Stefan Langerman, Ryuhei Uehara, and Yushi Uno leave this question open in Sections 4 and 5 of *Multifold Tiles of Polyominoes and Convex Lattice Polygons*, Thai Journal of Mathematics 21(4) (2023), pp. 975–976.\n\nThe authors reduce the possible witnesses to nine classes under $x \\mapsto Ax+b$, where $A$ is an integer matrix with determinant $1$ or $-1$ and $b \\in \\mathbb{Z}^2$. Two classes have three interior and eight boundary lattice points. Seven have four interior and six boundary lattice points.\n\nChuanming Zong classifies convex domains that sixfold tile by translates along a lattice. His theorem allows an arbitrary translation lattice. This question fixes the vertex lattice and area, allows all Euclidean isometries in the tiling, and requires the polygon to admit no onefold tiling by congruent copies.",
+  "references": [
+    "https://erikdemaine.org/papers/MultiTiling_TJM/paper.pdf#page=19",
+    "https://thaijmath.com/index.php/thaijmath/article/view/1559",
+    "https://arxiv.org/abs/1904.06911"
+  ],
+  "fields": ["Convex & Discrete Geometry"],
+  "authors": ["Kota Chida et al."],
+  "year": 2023,
+  "proposer": "ajghergich"
+}
