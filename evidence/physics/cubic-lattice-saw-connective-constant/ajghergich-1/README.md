@@ -1,0 +1,23 @@
+# Cubic-lattice self-avoiding walks
+
+The program certifies the rational interval `[3, 4.73191]` for the connective constant on the simple cubic lattice. For the lower endpoint, every walk that uses only the three positive coordinate directions has distinct vertices. Thus there are at least \(3^n\) self-avoiding walks of length \(n\).
+
+## Finite transfer matrix
+
+Every self-avoiding walk avoids repeated vertices at distances of up to 16 steps along the walk. We count walks subject to this weaker rule and use their growth rate as an upper bound.
+
+Put the current vertex at the origin. For each age \(t\) between 1 and 15, record the displacement \(u\) of the vertex visited \(t\) steps earlier if \(\|u\|_1\le16-t\). A vertex farther away cannot be revisited within 16 steps of its visit. Each additional step decreases the remaining budget by one, and can reduce the distance by at most one. Thus a discarded vertex stays irrelevant. A proposed step \(d\) is forbidden when it meets a retained vertex. Otherwise subtract \(d\) from the displacements, increase the ages by one, discard any vertex that exceeds its new budget, and record the old tip at age 1 with displacement \(-d\). On a nearest-neighbor walk the first eight prior vertices, when they exist, always satisfy the distance budget. The code stores them as a sequence of backward directions. For each age above eight, a field records one displacement or absence.
+
+For each state, apply a signed coordinate permutation that puts the age-1 displacement at \((-1,0,0)\). Among the eight such permutations, minimize the backward direction sequence, then the encoded older displacements. The group preserves distances and the step rule. For any two histories represented by the same key, it gives a bijection between their admissible continuations. The transition array records all five possible nonreverse directions individually, including multiple directions that lead to the same key.
+
+Start with the unique one-step state up to the signed coordinate permutations. Repeatedly take the set of all successors until the walk length is 15. Every later state is also realized by a walk of length 15. In fact its state is determined by those 15 steps, because older visits cannot forbid any later step under the 16-step rule. Its last 15 steps already form an admissible shorter walk. The code also checks that every computed successor at length 15 is in the length-15 state set. This gives a closed transfer matrix for continuations of walks of length at least 15.
+
+## Certificate and arithmetic
+
+Remove states that have no live successor until the live set stops changing. Write \(N\) for the number of states before removal and \(A\) for the transfer matrix on the remaining states. A walk that enters a removed state can take at most \(N\) more steps. This follows by giving each removed state its round number. All successors of that state were removed in earlier rounds. Hence any path in the full graph of length \(m>N\) stays in the live graph for its first \(m-N\) steps. The remaining \(N\) steps multiply the count by at most \(5^N\), independently of \(m\).
+
+Use floating-point power iteration to choose a vector, round its entries to integers, and give every live state a positive weight. The proof uses only the resulting integer vector \(v\). For the proposed bound \(p/q=473191/100000\), test every live row of the entrywise inequality \(qAv\le pv\). Forbidden steps and edges to removed states have weight zero. Every row has at most five terms. The code checks that both \(5q\max_i v_i\) and \(p\max_i v_i\) are below \(2^{63}\) before multiplication. The sums and products are nonnegative, so their difference also fits in signed 64-bit arithmetic. A positive difference in any live row stops the program with an error.
+
+Let \(b=p/q\), and let \(v_{\min}>0\) be the smallest live weight. The nonnegative entries of \(A\) and the checked inequality give \(A^j\mathbf{1}\le b^j v/v_{\min}\) for every \(j\ge0\). This bounds the number of continuations from each live state. The initial 15 steps and the final at most \(N\) steps contribute factors independent of the total walk length. Taking roots and passing to the limit gives \(\mu_3\le b\).
+
+The method uses the finite-memory approach of [Pönitz and Tittmann](https://doi.org/10.37236/1499). The reachability rule for individual older vertices and the positive-integer certificate also appear in [tarnhold's memory-14 contribution](https://github.com/lefttosolve2/open-math-agents/pull/218148). This implementation constructs the memory-16 graph with 64-bit state keys, precomputed transitions for the fields in those keys, and batches of NumPy arrays. It needs only Python and NumPy and has no input data files.
